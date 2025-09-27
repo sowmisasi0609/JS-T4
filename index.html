@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>expense tracker</title>
+</head>
+<body>
+    <h1>Expense Tracker</h1>
+
+<form onsubmit="addExpense(event)">
+    <input type="text" id="descInput" placeholder="Description" required>
+    <input type="number" id="amountInput" placeholder="Amount" required>
+    <button type="submit">Add Expense</button>
+</form>
+
+<h3>Filter by description:</h3>
+<input type="text" id="filterInput" placeholder="Search..." oninput="filterExpenses()">
+
+<h2>Total: $<span id="total">0</span></h2>
+
+<ul id="expenseList"></ul>
+
+<script src="traversal4.js"></script>
+
+</body>
+</html>
